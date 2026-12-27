@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Auto Unlock Confirm</string>
+    <string name="service_description">Automatically taps the Confirm button on Android Face Unlock prompts.</string>
+</resources>

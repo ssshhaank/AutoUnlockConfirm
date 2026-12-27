@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- Soft Material 3 tonal circle container -->
+    <path
+        android:fillColor="#D3E3FD"
+        android:pathData="M24,2 C11.85,2 2,11.85 2,24 C2,36.15 11.85,46 24,46 C36.15,46 46,36.15 46,24 C46,11.85 36.15,2 24,2 Z" />
+
+    <!-- Rounded Face Unlock outline (corner brackets, eyes, and smile) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M13,18.5 L13,16 Q13,13 16,13 L18.5,13 M29.5,13 L32,13 Q35,13 35,16 L35,18.5 M13,29.5 L13,32 Q13,35 16,35 L18.5,35 M29.5,35 L32,35 Q35,35 35,32 L35,29.5 M19.5,20.2 L19.5,21.2 M28.5,20.2 L28.5,21.2 M19.5,26.8 Q24,30.6 28.5,26.8"
+        android:strokeColor="#0B57D0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.8" />
+</vector>
